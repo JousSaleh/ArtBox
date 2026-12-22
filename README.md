@@ -140,6 +140,20 @@ On macOS or Linux, use `../.venv/bin/python` instead.
 - Roaa Alsulami
 - Sawsan Omar
 
+## Data sources
+
+The datasets are not included in this repository. We used them for academic, non-commercial purposes only.
+
+| Dataset | Used for | License |
+| --- | --- | --- |
+| [OpenBrush-75K](https://huggingface.co/datasets/Trever896/openbrush-75k) by jaddai | Training the linear probes and testing the grouping | MIT, as stated on the dataset page |
+| [Painting Medium Types](https://universe.roboflow.com/try-0vfdd) on Roboflow Universe | Training and testing the medium classifier in the notebook | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [The Met Collection](https://metmuseum.github.io/) | Additional medium experiments in the notebook | Open Access, public domain images |
+
+**Changes to Painting Medium Types:** we created our own train, validation, and test split (about 70/20/10), and checked the images for corrupted files and duplicates.
+
+All rights to the original artworks remain with their respective owners.
+
 ## Acknowledgments
 
 Thank you to the artists, to the contributors behind the OpenBrush collection and the Roboflow medium dataset, and to the developers of [CLIP](https://github.com/openai/CLIP), [PyTorch](https://pytorch.org/), [scikit-learn](https://scikit-learn.org/), and [FastAPI](https://fastapi.tiangolo.com/).
