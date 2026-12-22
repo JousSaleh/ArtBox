@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Collection | ArtBox</title>
+<link rel="stylesheet" href="/css/style.css?v=v3">
+<script defer src="/js/common.js?v=v3"></script><script defer src="/js/upload.js?v=v3"></script>
+</head>
+<body>
+<div class="site-shell">
+<header class="topbar">
+<a class="brand" href="/"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#79B0A8" d="M1 34V18A17 17 0 0 1 18 1v33Z"/><path fill="#762D38" d="M21 1a14 14 0 0 1 0 28Z"/><circle cx="28" cy="31" r="4" fill="#B49361"/></svg>ArtBox</a>
+<nav aria-label="Project steps"><a href="/" aria-current="page"><span>01</span> Upload</a><a href="/features.html"><span>02</span> Features</a><a href="/results.html"><span>03</span> Results</a></nav><a class="text-link" href="/guide.html">Category guide ↗</a>
+</header>
+<main class="inner-page workspace">
+      <div class="page-heading"><div><h1>Organize your <em>collection.</em></h1>
+<p>Group paintings by medium, theme, color and style.</p></div></div>
+
+      <form id="upload-form" class="upload-layout">
+        <section class="upload-main">
+          <div id="drop-zone" class="drop-zone">
+            <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp,image/bmp,image/tiff" multiple hidden>
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#265953" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M3 14v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></svg>
+            <h2>Drop your artworks here</h2>
+            <p><button class="button" type="button" id="browse-button">Choose images</button></p>
+            <span class="file-hint">4–500 images · 20 MB each max<br>JPG, PNG, WebP, BMP or TIFF</span>
+          </div>
+          <div class="selected-header"><div><h2>Selected images <span id="file-count" class="count-pill">0</span></h2></div><button type="button" class="quiet-button" id="clear-button">Clear all</button></div>
+          <div id="preview-grid" class="preview-grid"><div class="empty-selection"><span>▧</span><p>Your selected artworks will appear here.</p></div></div>
+        </section>
+
+        <aside class="upload-sidebar">
+          <div class="side-card">
+            
+            <h2>Grouping method</h2>
+            
+            <label class="algorithm-option selected" data-algorithm="CSP">
+              <input type="radio" name="algorithm" value="CSP" checked>
+              <span class="radio-custom"></span><span class="algorithm-copy"><strong>Constraint Satisfaction (CSP)</strong><small>Only returns groups that satisfy every rule.</small></span><span class="algorithm-mark">01</span>
+            </label>
+            <label class="algorithm-option" data-algorithm="GA">
+              <input type="radio" name="algorithm" value="GA">
+              <span class="radio-custom"></span><span class="algorithm-copy"><strong>Genetic Algorithm (GA)</strong><small>Seeks similar works and may break some rules.</small></span><span class="algorithm-mark">02</span>
+            </label>
+            <div class="settings-summary"><div><span>Number of groups</span><strong>04</strong></div><div><span>Similarity threshold</span><strong>0.25</strong></div><div><span>Group capacity</span><strong>Dynamic</strong></div></div>
+            <button id="analyze-button" class="button button-dark button-full" type="submit" disabled>Analyze artworks <span>↗</span></button>
+            <p id="upload-status" class="form-status" role="status">Select at least four images to continue.</p>
+          </div>
+          <p id="model-status" role="status"></p><div class="side-note"><span>i</span><p>The first run downloads the model, so it can take a few minutes.</p></div>
+        </aside>
+      </form>
+    </main>
+<footer><b>ArtBox</b><a href="/guide.html">Category guide ↗</a><span>Exhibition planning · 2026</span></footer>
+</div>
+</body></html>

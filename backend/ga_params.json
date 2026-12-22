@@ -1,0 +1,13 @@
+{
+  "pop_size": 100,
+  "generations": 3000,
+  "moves_per_child": 1.0,
+  "patience": 100,
+  "crossover": "one_point",
+  "crossover_rate": 0.9,
+  "tournament_k": 3,
+  "elite": 2,
+  "penalty": 1.0,
+  "tuned_on": "N=100 only, seeds 100-104, 18 settings (see ga_tuning.csv)",
+  "frozen_on": "2026-12-22"
+}
